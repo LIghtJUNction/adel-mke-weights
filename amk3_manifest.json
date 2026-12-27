@@ -1,0 +1,101 @@
+{
+  "architecture": "MKE-Compact v3 Pure Adel-DH (12L D=896 H=14x64 FFN=1536, 0 Attention, 0 KV-Cache)",
+  "method": "MKE Depth+Activation Pullback (24L->12L, FFN 4864->1536) + Q8_G32 Embed + Q4_G32 Body",
+  "vocab_size": 16384,
+  "d_model": 896,
+  "n_layers": 12,
+  "n_heads": 14,
+  "head_dim": 64,
+  "ffn_dim": 1536,
+  "conv_k": 4,
+  "total_params": 102760448,
+  "total_bytes": 67126104,
+  "state_bytes": 3268608,
+  "teacher_val_ppl": 29.42,
+  "val_ppl_bf16": 107.35,
+  "val_ppl_quant": 110.06,
+  "golden_prompt": [
+    10,
+    20,
+    30,
+    40
+  ],
+  "golden_logits": [
+    4.912232,
+    7.18886,
+    4.870728,
+    2.69251,
+    6.704984
+  ],
+  "shards": [
+    {
+      "file": "amk3_c00.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amk3_c01.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amk3_c02.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amk3_c03.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amk3_c04.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amk3_c05.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amk3_c06.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amk3_c07.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amk3_c08.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amk3_c09.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amk3_c10.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amk3_c11.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amk3_c12.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amk3_c13.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amk3_c14.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amk3_c15.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amk3_c16.bin",
+      "bytes": 17240
+    }
+  ],
+  "shard_chunk_bytes": 4194304
+}

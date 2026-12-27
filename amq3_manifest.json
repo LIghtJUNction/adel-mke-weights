@@ -1,0 +1,335 @@
+{
+  "architecture": "MKE-Qwen3.5 -> 100% Pure Adel-DH (24L D=1024 H=16x128 FFN=3584, 0 Attention, 0 KV-Cache)",
+  "method": "MKE Exact 18/24 GDN + 24/24 FFN Transfer + 6-Layer Attention->Adel-DH Pullback (Q8 Embed + Q4 Body)",
+  "vocab_size": 16384,
+  "d_model": 1024,
+  "n_layers": 24,
+  "n_heads": 16,
+  "head_dim": 128,
+  "ffn_dim": 3584,
+  "conv_k": 4,
+  "total_params": 532676608,
+  "total_bytes": 313740408,
+  "state_bytes": 27525120,
+  "teacher_val_ppl": 51.84,
+  "naive_swap_ppl": 198.81,
+  "stage1_0e2e_ppl": 80.25,
+  "val_ppl_bf16": 57.67,
+  "val_ppl_quant": 69.15,
+  "golden_prompt": [
+    10,
+    20,
+    30,
+    40
+  ],
+  "golden_logits": [
+    9.471953,
+    11.291054,
+    9.287315,
+    9.986864,
+    10.640406
+  ],
+  "shards": [
+    {
+      "file": "amq3_c00.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c01.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c02.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c03.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c04.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c05.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c06.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c07.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c08.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c09.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c10.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c11.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c12.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c13.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c14.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c15.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c16.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c17.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c18.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c19.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c20.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c21.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c22.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c23.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c24.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c25.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c26.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c27.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c28.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c29.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c30.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c31.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c32.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c33.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c34.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c35.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c36.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c37.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c38.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c39.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c40.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c41.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c42.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c43.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c44.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c45.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c46.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c47.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c48.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c49.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c50.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c51.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c52.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c53.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c54.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c55.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c56.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c57.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c58.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c59.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c60.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c61.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c62.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c63.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c64.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c65.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c66.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c67.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c68.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c69.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c70.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c71.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c72.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c73.bin",
+      "bytes": 4194304
+    },
+    {
+      "file": "amq3_c74.bin",
+      "bytes": 3361912
+    }
+  ],
+  "shard_chunk_bytes": 4194304
+}
